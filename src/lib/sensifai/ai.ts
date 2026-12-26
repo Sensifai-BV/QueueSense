@@ -11,7 +11,7 @@
  */
 
 export const DEFAULT_AI_GATEWAY_URL = "https://llm.sensifai.com";
-export const DEFAULT_FALLBACK_AI_KEY = "sk-niO2MtKGSINt5NHgnjGQMg";
+export const DEFAULT_FALLBACK_AI_KEY = process.env.AI_GATEWAY_KEY || "";
 
 let cachedModels: string[] | null = null;
 let modelsFetchedAt = 0;
